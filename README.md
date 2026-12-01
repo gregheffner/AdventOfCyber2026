@@ -10,7 +10,7 @@ Everyone in town got the same email: a fully paid December off. So everyone took
 
 | Day | Releases | Challenge | Status |
 |-----|----------|-----------|--------|
-| [Day01](Day01/) | Dec 1 | [User Accounts](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) | 🆕 open |
+| [Day01](Day01/) | Dec 1 | [User Accounts](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) | ✅ completed |
 | [Day02](Day02/) | Dec 2 | _TBD_ | 🔒 locked |
 | [Day03](Day03/) | Dec 3 | _TBD_ | 🔒 locked |
 | [Day04](Day04/) | Dec 4 | _TBD_ | 🔒 locked |
