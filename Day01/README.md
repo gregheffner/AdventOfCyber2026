@@ -1,8 +1,8 @@
-# Day 01
+# Day 01 — User Accounts
 
-**Releases:** December 1, 2026 · 4 PM GMT (11 AM ET) · [Event page](https://tryhackme.com/adventofcyber26)
+**Releases:** December 1, 2026 · 4 PM GMT (11 AM ET) · [Room: User Accounts](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) · [Event page](https://tryhackme.com/adventofcyber26)
 
-_Walkthrough coming after this day unlocks and I finish it._
+_Walkthrough coming after I finish it._
 
 ## Walkthrough
 
